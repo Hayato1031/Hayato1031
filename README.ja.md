@@ -12,6 +12,14 @@
   <a href="https://www.wantedly.com/id/hayato1031"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-wantedly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-wantedly-light.svg"><img src="assets/link-wantedly-dark.svg" height="30" alt="Wantedly"></picture></a>
 </p>
 
+<a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seeds-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/seeds-light.svg"><img src="assets/seeds-dark.svg" width="100%" alt="種を植えてくれた人の数だけ花びらが増える花"></picture></a>
+
+<p align="center">
+  <a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-seed-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-seed-light.svg"><img src="assets/link-seed-dark.svg" height="30" alt="Plant a seed"></picture></a>
+</p>
+
+<p align="center">タイトルを <b>seed</b> にして Issue を立てると、上の花にあなたの花びらが 1 枚増えます（1 人 1 枚）。</p>
+
 ## asobi
 
 <a href="https://asobi.myura.me/playground#code=cmVxdWlyZSAiYXNvYmkiCgojIE1vaXJlOiBvbmUgc2V0IG9mIHJpbmdzIGdvZXMgcm91bmQgYW5vdGhlciwgYW5kIHdoZXJlIHRoZXkgY3Jvc3MgdGhleQojIHdlYXZlIGEgcGF0dGVybiB0aGF0IG5laXRoZXIgb2YgdGhlbSBoYXMuCnJpbmdzID0gKDEuLjQwKS5tYXAgeyB8aXwgY2lyY2xlKGkgKiAxOCkub3V0bGluZWQoOndoaXRlLCB3aWR0aDogMC45KSB9LnJlZHVjZSg6KykKbW92aW5nID0gKHJpbmdzICsgY2lyY2xlKDUpLmNvbG9yZWQoOmNyaW1zb24pKS5vcmJpdCg1NCwgZXZlcnk6IDMwKQoKc2hvdyByaW5ncy5vcGFjaXR5KDAuNCkgKyBtb3ZpbmcsIG9uOiAiIzBiMGIwZiIsIHBhcGVyOiBbMTIwMCwgMzQwXQo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/asobi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/asobi-light.svg"><img src="assets/asobi-dark.svg" width="100%" alt="asobi で描いたモアレ"></picture></a>
@@ -46,14 +54,6 @@ Ruby のクリエイティブコーディング gem。このページの絵は�
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sky-light.svg"><img src="assets/sky-dark.svg" width="100%" alt="これまでにもらったスターを星座にした図"></picture>
-
-<a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seeds-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/seeds-light.svg"><img src="assets/seeds-dark.svg" width="100%" alt="種を植えてくれた人の数だけ花びらが増える花"></picture></a>
-
-<p align="center">
-  <a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-seed-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-seed-light.svg"><img src="assets/link-seed-dark.svg" height="30" alt="Plant a seed"></picture></a>
-</p>
-
-<p align="center">タイトルを <b>seed</b> にして Issue を立てると、上の花にあなたの花びらが 1 枚増えます（1 人 1 枚）。</p>
 
 <p align="center"><sub>非公開も含むすべてのリポジトリから数え、GitHub Actions が 1 時間ごとに描き直しています。</sub></p>
 
