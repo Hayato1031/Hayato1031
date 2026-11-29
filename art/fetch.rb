@@ -13,11 +13,18 @@ require "open3"
 require "date"
 require "time"
 
-def graphql(query, **vars)
+# With soft: true a failure answers nil instead of stopping, so one part the
+# token cannot read keeps its old numbers and the rest is still counted.
+def graphql(query, soft: false, **vars)
   args = ["api", "graphql", "-f", "query=#{query}"]
   vars.each { |k, v| args += ["-F", "#{k}=#{v}"] unless v.nil? }
   out, err, status = Open3.capture3("gh", *args)
-  abort "gh failed, keeping the old data: #{err}" unless status.success?
+  unless status.success?
+    abort "gh failed, keeping the old data: #{err}" unless soft
+
+    warn "skipped, kept the old numbers: #{err.strip}"
+    return nil
+  end
   JSON.parse(out).fetch("data")
 end
 
@@ -104,7 +111,7 @@ STARS = <<~GRAPHQL
   } } }
 GRAPHQL
 starred = repos.select { |repo| repo["stargazerCount"].positive? }.flat_map do |repo|
-  graphql(STARS, name: repo["name"]).dig("viewer", "repository", "stargazers", "edges").map do |edge|
+  (graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges") || []).map do |edge|
     { "at" => edge["starredAt"][0, 10], "repo" => repo["isPrivate"] ? nil : repo["name"] }
   end
 end.sort_by { _1["at"] }
@@ -120,18 +127,24 @@ PULLS = <<~GRAPHQL
     pageInfo { hasNextPage endCursor } nodes { createdAt state }
   } } }
 GRAPHQL
+path = File.expand_path("data/activity.json", __dir__)
+before = File.exist?(path) ? JSON.parse(File.read(path)) : nil
+
 pulls = []
 cursor = nil
 loop do
-  page = graphql(PULLS, after: cursor).dig("viewer", "pullRequests")
+  page = graphql(PULLS, soft: true, after: cursor)&.dig("viewer", "pullRequests")
+  unless page
+    pulls = before&.fetch("pulls", nil) || []
+    break
+  end
+
   pulls.concat(page["nodes"].map { |pr| { "at" => pr["createdAt"][0, 10], "state" => pr["state"].downcase } })
   break unless page["pageInfo"]["hasNextPage"]
 
   cursor = page["pageInfo"]["endCursor"]
 end
 
-path = File.expand_path("data/activity.json", __dir__)
-before = File.exist?(path) ? JSON.parse(File.read(path)) : nil
 private_count = repos.count { |repo| repo["isPrivate"] }
 if private_count.zero? && before && before["private"].to_i.positive?
   abort "This token sees no private repositories, keeping the old data."
