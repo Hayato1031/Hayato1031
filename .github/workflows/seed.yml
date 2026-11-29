@@ -1,0 +1,57 @@
+# Anyone can plant a seed: open an issue titled "seed" and a petal is added
+# to the flower on the profile. One seed for each person. The issue is
+# answered and closed.
+name: Seed
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: redraw
+
+jobs:
+  plant:
+    if: startsWith(github.event.issue.title, 'seed') || startsWith(github.event.issue.title, 'Seed') || startsWith(github.event.issue.title, '🌱')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Plant
+        id: plant
+        env:
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: echo "result=$(ruby art/plant.rb "$LOGIN")" >> "$GITHUB_OUTPUT"
+      - name: Draw
+        if: startsWith(steps.plant.outputs.result, 'planted')
+        run: bundle exec ruby art/build.rb seeds
+      - name: Commit
+        if: startsWith(steps.plant.outputs.result, 'planted')
+        env:
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art/data/seeds.json assets/seeds-*.svg
+          git commit -m "Plant a seed from @$LOGIN"
+          git pull --rebase
+          git push
+      - name: Answer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ steps.plant.outputs.result }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ "${RESULT#planted }" != "$RESULT" ]; then
+            body="Thank you! Your seed is petal #${RESULT#planted } on [the flower](https://github.com/${GITHUB_REPOSITORY_OWNER}). It may take a minute to show."
+          else
+            body="You have already planted a seed. It is still growing on [the flower](https://github.com/${GITHUB_REPOSITORY_OWNER})."
+          fi
+          gh issue comment "$NUMBER" -R "$GITHUB_REPOSITORY" --body "$body"
+          gh issue close "$NUMBER" -R "$GITHUB_REPOSITORY"

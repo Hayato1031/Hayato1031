@@ -12,9 +12,10 @@ bundle exec ruby art/fetch.rb          # counts the commits again (needs gh, sig
 | File | What it is |
 | --- | --- |
 | [`studio.rb`](studio.rb) | Places asobi's pictures on a canvas and loops them with CSS, so each piece is one SVG with no script (GitHub does not run scripts in images). Every piece is drawn twice, for the dark and the light theme. |
-| [`sketches/`](sketches) | One file for each piece: the banner, the latest commit, the clock, the tree rings, the 365 days, the year, the punch card, the repositories, the pull requests, the stars, the moiré, the buttons and the ruler. |
+| [`sketches/`](sketches) | One file for each piece: the banner, the latest commit, the clock, the tree rings, the 365 days, the year, the punch card, the repositories, the pull requests, the stars, the city, the tide, the seeds, the moiré, the buttons and the ruler. |
 | [`data/activity.json`](data/activity.json) | What the data pictures draw: totals only (commits by month, day, hour and weekday, bytes of each language, the dates of stars received, the latest commit), never the name of a private repository. |
 | [`fetch.rb`](fetch.rb) | Writes that file from the GitHub API. |
+| [`data/seeds.json`](data/seeds.json) and [`plant.rb`](plant.rb) | The seeds visitors plant by opening an issue titled `seed` ([`seed.yml`](../.github/workflows/seed.yml) answers and closes it). |
 | [`play/`](play) | Two sketches written as plain asobi, to open in the [playground](https://asobi.myura.me/playground). |
 
 ## Redrawn every hour

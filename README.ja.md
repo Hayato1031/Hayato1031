@@ -34,7 +34,11 @@ Ruby のクリエイティブコーディング gem。このページの絵は�
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/year-light.svg"><img src="assets/year-dark.svg" width="100%" alt="直近 1 年のコミットを音の波形にした図と、使っている言語の割合"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/city-light.svg"><img src="assets/city-dark.svg" width="100%" alt="直近 1 年のコミットを街にした図"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/punch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/punch-light.svg"><img src="assets/punch-dark.svg" width="100%" alt="曜日と時間ごとのコミットのパンチカード"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tide-light.svg"><img src="assets/tide-dark.svg" width="100%" alt="週ごとに足した行と消した行を潮の満ち引きにした図"></picture>
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/started-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/started-light.svg"><img src="assets/started-dark.svg" width="49%" alt="作ったリポジトリを 1 つ 1 マスで並べた図"></picture>
@@ -42,6 +46,14 @@ Ruby のクリエイティブコーディング gem。このページの絵は�
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sky-light.svg"><img src="assets/sky-dark.svg" width="100%" alt="これまでにもらったスターを星座にした図"></picture>
+
+<a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seeds-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/seeds-light.svg"><img src="assets/seeds-dark.svg" width="100%" alt="種を植えてくれた人の数だけ花びらが増える花"></picture></a>
+
+<p align="center">
+  <a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-seed-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-seed-light.svg"><img src="assets/link-seed-dark.svg" height="30" alt="Plant a seed"></picture></a>
+</p>
+
+<p align="center">タイトルを <b>seed</b> にして Issue を立てると、上の花にあなたの花びらが 1 枚増えます（1 人 1 枚）。</p>
 
 <p align="center"><sub>非公開も含むすべてのリポジトリから数え、GitHub Actions が 1 時間ごとに描き直しています。</sub></p>
 

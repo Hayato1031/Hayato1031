@@ -6,8 +6,8 @@ module Links
   ADVANCE = 9.9 # one letter of the label: 15px monospace with its spacing
   LABELS = { "asobi" => "asobi", "portfolio" => "Portfolio", "qiita" => "Qiita", "x" => "X",
              "wantedly" => "Wantedly", "playground" => "Try it in your browser",
-             "source" => "Source" }.freeze
-  LOUD = %w[asobi playground].freeze # the red ones
+             "source" => "Source", "seed" => "Plant a seed" }.freeze
+  LOUD = %w[asobi playground seed].freeze # the red ones
 end
 
 Links::LABELS.each do |name, label|

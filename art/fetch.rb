@@ -123,6 +123,52 @@ repos.select { |repo| repo["stargazerCount"].positive? }.each do |repo|
   edges.each { |edge| starred << { "at" => edge["starredAt"][0, 10], "repo" => repo["isPrivate"] ? nil : repo["name"] } }
 end
 starred = starred ? starred.sort_by { _1["at"] } : (before&.fetch("stars", nil) || [])
+# Lines I added and deleted each week, from GitHub's own statistics. GitHub
+# works them out only when asked (it answers 202 until they are ready), so
+# every repository is asked once to start the work, then again in rounds.
+# If many are still not ready, the old numbers stay.
+def stats(owner, name, me)
+  out, _err, status = Open3.capture3("gh", "api", "-i", "repos/#{owner}/#{name}/stats/contributors")
+  head, body = out.split(/\r?\n\r?\n/, 2)
+  code = head.to_s.lines.first.to_s.split[1] # "HTTP/2.0 200 OK"
+  return :later if code == "202"
+  return [] if code == "204"
+  return :failed unless status.success? && code == "200"
+
+  mine = JSON.parse(body.to_s.empty? ? "[]" : body).find { |c| c.dig("author", "login") == me }
+  mine ? mine["weeks"] : []
+end
+
+login = graphql("query { viewer { login } }").dig("viewer", "login")
+tide = Hash.new { |h, k| h[k] = [0, 0] }
+waiting = repos.map { _1["name"] }
+failed = 0
+5.times do |round|
+  sleep 15 if round.positive?
+  waiting = waiting.select do |name|
+    weeks = stats(login, name, login)
+    next true if weeks == :later
+    (failed += 1; next false) if weeks == :failed
+
+    weeks.each do |week|
+      next if week["a"].zero? && week["d"].zero?
+
+      day = Time.at(week["w"]).utc.to_date.iso8601
+      tide[day][0] += week["a"]
+      tide[day][1] += week["d"]
+    end
+    false
+  end
+  break if waiting.empty?
+end
+missing = waiting.size + failed
+if missing > repos.size / 10
+  warn "#{missing} repositories had no statistics yet; kept the old tide"
+  tide = before&.fetch("tide", nil) || {}
+else
+  tide = tide.sort.to_h
+end
+
 downloads = begin
   require "net/http"
   JSON.parse(Net::HTTP.get(URI("https://rubygems.org/api/v1/gems/asobi.json"))).fetch("downloads")
@@ -169,6 +215,7 @@ data = {
   "pulls" => pulls.sort_by { _1["at"] },
   "languages" => languages.sort_by { |_, size| -size }.to_h,
   "stars" => starred,
+  "tide" => tide,
   "last_commit" => last && { "at" => last[0].iso8601, "repo" => last[1] },
   "asobi_downloads" => downloads || before&.dig("asobi_downloads")
 }
@@ -179,6 +226,6 @@ end
 
 File.write(path, JSON.pretty_generate(
   { "as_of" => Date.today.iso8601,
-    "note" => "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, and asobi's downloads. No names." }.merge(data)
+    "note" => "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names." }.merge(data)
 ) + "\n")
 puts "#{data["repositories"]} repositories, #{data["commits"]} commits, #{data["languages"].size} languages."

@@ -34,7 +34,11 @@ A creative-coding gem for Ruby. Every picture on this page is drawn with it. Fea
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/year-light.svg"><img src="assets/year-dark.svg" width="100%" alt="The last year of commits as a sound wave, and my languages"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/city-light.svg"><img src="assets/city-dark.svg" width="100%" alt="The last year of commits as a city"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/punch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/punch-light.svg"><img src="assets/punch-dark.svg" width="100%" alt="A punch card of my commits by weekday and hour"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tide-light.svg"><img src="assets/tide-dark.svg" width="100%" alt="Lines added and deleted each week, as a tide"></picture>
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/started-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/started-light.svg"><img src="assets/started-dark.svg" width="49%" alt="Every repository I have started, one square each"></picture>
@@ -42,6 +46,14 @@ A creative-coding gem for Ruby. Every picture on this page is drawn with it. Fea
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sky-light.svg"><img src="assets/sky-dark.svg" width="100%" alt="Every star my repositories have received, as a constellation"></picture>
+
+<a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seeds-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/seeds-light.svg"><img src="assets/seeds-dark.svg" width="100%" alt="A flower with one petal for every visitor who planted a seed"></picture></a>
+
+<p align="center">
+  <a href="https://github.com/Hayato1031/Hayato1031/issues/new?title=seed&body=%F0%9F%8C%B1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-seed-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-seed-light.svg"><img src="assets/link-seed-dark.svg" height="30" alt="Plant a seed"></picture></a>
+</p>
+
+<p align="center">Open an issue titled <b>seed</b> and a petal of yours grows on the flower above, one for each person.</p>
 
 <p align="center"><sub>Counted from every repository I own, private ones included, and redrawn every hour by GitHub Actions.</sub></p>
 
