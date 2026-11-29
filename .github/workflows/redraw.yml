@@ -1,0 +1,42 @@
+# Every hour: count the commits again and redraw the pictures.
+# If anything fails, nothing is committed and the page stays as it was.
+#
+# The counts include private repositories, so it needs a token that
+# can see them: a secret named PROFILE_TOKEN (a classic token with the
+# "repo" scope, or a fine-grained one with read access to metadata and
+# contents of all repositories). Without it the data is left alone.
+name: Redraw
+
+on:
+  schedule:
+    - cron: "17 * * * *" # every hour
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: redraw
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Count the commits
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        if: env.GH_TOKEN != ''
+        run: bundle exec ruby art/fetch.rb
+      - name: Draw
+        run: bundle exec ruby art/build.rb
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art/data assets
+          git diff --cached --quiet || git commit -m "Redraw the pictures"
+          git push
