@@ -1,9 +1,9 @@
 {
   "as_of": "2026-11-29",
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
-  "repositories": 106,
-  "private": 69,
-  "commits": 1008,
+  "repositories": 107,
+  "private": 70,
+  "commits": 1033,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -39,7 +39,7 @@
     "2026-07": 22,
     "2026-08": 72,
     "2026-09": 34,
-    "2026-11": 65
+    "2026-11": 90
   },
   "days": {
     "2025-12-11": 2,
@@ -129,10 +129,11 @@
     "2026-11-24": 2,
     "2026-11-26": 1,
     "2026-11-27": 6,
-    "2026-11-29": 4
+    "2026-11-29": 26,
+    "2026-11-30": 3
   },
   "hours": [
-    81,
+    84,
     84,
     47,
     16,
@@ -149,17 +150,17 @@
     60,
     68,
     75,
-    61,
+    63,
     62,
     53,
-    67,
-    80,
-    71,
-    80
+    70,
+    83,
+    75,
+    90
   ],
   "weekdays": [
-    142,
-    197,
+    164,
+    200,
     123,
     103,
     156,
@@ -185,16 +186,16 @@
       9,
       8,
       9,
-      4,
+      6,
       13,
       3,
+      19,
       16,
-      13,
-      20,
-      16
+      24,
+      26
     ],
     [
-      23,
+      26,
       29,
       11,
       8,
@@ -770,6 +771,10 @@
     {
       "year": 2026,
       "public": true
+    },
+    {
+      "year": 2026,
+      "public": false
     },
     {
       "year": 2026,
@@ -2035,11 +2040,11 @@
     }
   ],
   "languages": {
-    "TypeScript": 13089538,
-    "JavaScript": 4009778,
-    "Ruby": 2129995,
-    "HTML": 1499419,
-    "CSS": 1105461,
+    "TypeScript": 13175228,
+    "JavaScript": 4100612,
+    "Ruby": 2140024,
+    "HTML": 1614002,
+    "CSS": 1123874,
     "Kotlin": 230472,
     "Python": 118442,
     "SCSS": 114341,
@@ -2505,13 +2510,13 @@
       961
     ],
     "2026-11-29": [
-      4074,
-      68
+      11714,
+      6504
     ]
   },
   "last_commit": {
-    "at": "2026-11-29T16:48:49+09:00",
-    "repo": "Hayato1031"
+    "at": "2026-11-30T00:31:15+09:00",
+    "repo": null
   },
-  "asobi_downloads": 1205
+  "asobi_downloads": 1210
 }
