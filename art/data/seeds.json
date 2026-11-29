@@ -1,4 +1,9 @@
 {
   "note": "One seed for each person who opened an issue titled seed on this repository.",
-  "seeds": []
+  "seeds": [
+    {
+      "login": "Hayato1031",
+      "at": "2026-11-29"
+    }
+  ]
 }
