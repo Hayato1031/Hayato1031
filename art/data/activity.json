@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, and asobi's downloads. No names.",
   "repositories": 106,
   "private": 69,
-  "commits": 1005,
+  "commits": 1006,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -39,7 +39,7 @@
     "2026-07": 22,
     "2026-08": 72,
     "2026-09": 34,
-    "2026-11": 62
+    "2026-11": 63
   },
   "days": {
     "2025-12-11": 2,
@@ -129,7 +129,7 @@
     "2026-11-24": 2,
     "2026-11-26": 1,
     "2026-11-27": 6,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "hours": [
     81,
@@ -148,7 +148,7 @@
     27,
     60,
     68,
-    72,
+    73,
     61,
     62,
     53,
@@ -158,7 +158,7 @@
     80
   ],
   "weekdays": [
-    139,
+    140,
     197,
     123,
     103,
@@ -184,7 +184,7 @@
       6,
       9,
       8,
-      6,
+      7,
       4,
       13,
       3,
@@ -2054,85 +2054,10 @@
     "Procfile": 141
   },
   "stars": [
-    {
-      "at": "2024-02-27",
-      "repo": "overthink"
-    },
-    {
-      "at": "2024-06-25",
-      "repo": "line_secretarybot"
-    },
-    {
-      "at": "2024-09-20",
-      "repo": "markdown-demo"
-    },
-    {
-      "at": "2024-09-20",
-      "repo": null
-    },
-    {
-      "at": "2024-09-20",
-      "repo": null
-    },
-    {
-      "at": "2024-09-20",
-      "repo": "TaskManager"
-    },
-    {
-      "at": "2025-03-03",
-      "repo": "sushida-automate"
-    },
-    {
-      "at": "2025-07-10",
-      "repo": null
-    },
-    {
-      "at": "2026-01-06",
-      "repo": null
-    },
-    {
-      "at": "2026-06-04",
-      "repo": null
-    },
-    {
-      "at": "2026-09-16",
-      "repo": null
-    },
-    {
-      "at": "2026-11-12",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-12",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-19",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-19",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-21",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-21",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-27",
-      "repo": "asobi"
-    },
-    {
-      "at": "2026-11-28",
-      "repo": "asobi"
-    }
+
   ],
   "last_commit": {
-    "at": "2026-11-29T16:07:19+09:00",
+    "at": "2026-11-29T16:10:31+09:00",
     "repo": "Hayato1031"
   },
   "asobi_downloads": 1205
