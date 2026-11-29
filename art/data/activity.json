@@ -2054,7 +2054,82 @@
     "Procfile": 141
   },
   "stars": [
-
+    {
+      "at": "2024-02-27",
+      "repo": "overthink"
+    },
+    {
+      "at": "2024-06-25",
+      "repo": "line_secretarybot"
+    },
+    {
+      "at": "2024-09-20",
+      "repo": "markdown-demo"
+    },
+    {
+      "at": "2024-09-20",
+      "repo": null
+    },
+    {
+      "at": "2024-09-20",
+      "repo": null
+    },
+    {
+      "at": "2024-09-20",
+      "repo": "TaskManager"
+    },
+    {
+      "at": "2025-03-03",
+      "repo": "sushida-automate"
+    },
+    {
+      "at": "2025-07-10",
+      "repo": null
+    },
+    {
+      "at": "2026-01-06",
+      "repo": null
+    },
+    {
+      "at": "2026-06-04",
+      "repo": null
+    },
+    {
+      "at": "2026-09-16",
+      "repo": null
+    },
+    {
+      "at": "2026-11-12",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-12",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-19",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-19",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-21",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-21",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-27",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-11-28",
+      "repo": "asobi"
+    }
   ],
   "last_commit": {
     "at": "2026-11-29T16:10:31+09:00",

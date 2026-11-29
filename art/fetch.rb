@@ -59,6 +59,9 @@ COMMITS = <<~GRAPHQL
   }
 GRAPHQL
 
+path = File.expand_path("data/activity.json", __dir__)
+before = File.exist?(path) ? JSON.parse(File.read(path)) : nil
+
 repos = []
 me = nil
 after = nil
@@ -110,11 +113,16 @@ STARS = <<~GRAPHQL
     stargazers(first: 100, orderBy: {field: STARRED_AT, direction: ASC}) { edges { starredAt } }
   } } }
 GRAPHQL
-starred = repos.select { |repo| repo["stargazerCount"].positive? }.flat_map do |repo|
-  (graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges") || []).map do |edge|
-    { "at" => edge["starredAt"][0, 10], "repo" => repo["isPrivate"] ? nil : repo["name"] }
+starred = []
+repos.select { |repo| repo["stargazerCount"].positive? }.each do |repo|
+  edges = graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges")
+  unless edges
+    starred = nil # one repository could not be read: keep the old stars
+    break
   end
-end.sort_by { _1["at"] }
+  edges.each { |edge| starred << { "at" => edge["starredAt"][0, 10], "repo" => repo["isPrivate"] ? nil : repo["name"] } }
+end
+starred = starred ? starred.sort_by { _1["at"] } : (before&.fetch("stars", nil) || [])
 downloads = begin
   require "net/http"
   JSON.parse(Net::HTTP.get(URI("https://rubygems.org/api/v1/gems/asobi.json"))).fetch("downloads")
@@ -127,9 +135,6 @@ PULLS = <<~GRAPHQL
     pageInfo { hasNextPage endCursor } nodes { createdAt state }
   } } }
 GRAPHQL
-path = File.expand_path("data/activity.json", __dir__)
-before = File.exist?(path) ? JSON.parse(File.read(path)) : nil
-
 pulls = []
 cursor = nil
 loop do
