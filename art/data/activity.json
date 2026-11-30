@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 107,
   "private": 70,
-  "commits": 1033,
+  "commits": 1036,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -39,7 +39,7 @@
     "2026-07": 22,
     "2026-08": 72,
     "2026-09": 34,
-    "2026-11": 90
+    "2026-11": 93
   },
   "days": {
     "2025-12-11": 2,
@@ -130,7 +130,7 @@
     "2026-11-26": 1,
     "2026-11-27": 6,
     "2026-11-29": 26,
-    "2026-11-30": 3
+    "2026-11-30": 6
   },
   "hours": [
     84,
@@ -143,7 +143,7 @@
     0,
     6,
     9,
-    9,
+    12,
     31,
     21,
     27,
@@ -160,7 +160,7 @@
   ],
   "weekdays": [
     164,
-    200,
+    203,
     123,
     103,
     156,
@@ -205,7 +205,7 @@
       0,
       3,
       5,
-      2,
+      5,
       10,
       5,
       3,
@@ -2041,9 +2041,9 @@
   ],
   "languages": {
     "TypeScript": 13174258,
-    "JavaScript": 4104193,
+    "JavaScript": 4156400,
     "Ruby": 2140024,
-    "HTML": 1614002,
+    "HTML": 1614843,
     "CSS": 1128145,
     "Kotlin": 230472,
     "Python": 118442,
@@ -2510,13 +2510,13 @@
       961
     ],
     "2026-11-29": [
-      11714,
-      6504
+      12558,
+      6573
     ]
   },
   "last_commit": {
-    "at": "2026-11-30T00:31:15+09:00",
+    "at": "2026-11-30T10:57:53+09:00",
     "repo": null
   },
-  "asobi_downloads": 1217
+  "asobi_downloads": 1218
 }
