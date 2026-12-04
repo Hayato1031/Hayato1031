@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
@@ -2529,5 +2529,5 @@
     "at": "2026-12-02T22:25:16+09:00",
     "repo": null
   },
-  "asobi_downloads": 1247
+  "asobi_downloads": 1268
 }
