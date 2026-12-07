@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1064,
+  "commits": 1072,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 112,
-    "2026-12": 9
+    "2026-12": 17
   },
   "days": {
     "2025-12-11": 2,
@@ -134,7 +134,8 @@
     "2026-11-30": 25,
     "2026-12-01": 5,
     "2026-12-02": 3,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 8
   },
   "hours": [
     84,
@@ -152,8 +153,8 @@
     21,
     27,
     67,
-    68,
-    76,
+    72,
+    80,
     69,
     62,
     53,
@@ -164,7 +165,7 @@
   ],
   "weekdays": [
     165,
-    222,
+    230,
     128,
     106,
     156,
@@ -214,8 +215,8 @@
       5,
       3,
       11,
-      13,
-      11,
+      17,
+      15,
       20,
       9,
       8,
@@ -2052,13 +2053,13 @@
     }
   ],
   "languages": {
-    "TypeScript": 13255604,
-    "JavaScript": 4205746,
+    "TypeScript": 13195652,
+    "JavaScript": 4215406,
     "Ruby": 2139917,
     "HTML": 1745453,
-    "CSS": 1151891,
+    "CSS": 1131702,
     "Kotlin": 230472,
-    "Python": 163139,
+    "Python": 214281,
     "SCSS": 114341,
     "Shell": 47333,
     "Astro": 40749,
@@ -2524,11 +2525,15 @@
     "2026-11-29": [
       69349,
       7207
+    ],
+    "2026-12-06": [
+      1454,
+      1555
     ]
   },
   "last_commit": {
-    "at": "2026-12-06T22:59:53+09:00",
-    "repo": "asobi"
+    "at": "2026-12-07T16:47:02+09:00",
+    "repo": null
   },
-  "asobi_downloads": 1315
+  "asobi_downloads": 1331
 }
