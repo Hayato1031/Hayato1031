@@ -29,7 +29,6 @@ jobs:
       - name: Count the commits
         env:
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
-          PUBLIC_TOKEN: ${{ github.token }}
         if: env.GH_TOKEN != ''
         run: bundle exec ruby art/fetch.rb
       - name: Draw

@@ -109,8 +109,7 @@ repos.each do |repo|
 end
 
 # Every star my repositories have received, with its date. A public
-# repository's stars are public, so any token can read them (the workflow
-# uses its own, in PUBLIC_TOKEN). A private one is named only by a short
+# repository's stars are public, so they are read without any token. A private one is named only by a short
 # key, never its name; if its stars cannot be read, its star count is used
 # and new stars are dated today.
 STARS = <<~GRAPHQL
@@ -120,13 +119,21 @@ STARS = <<~GRAPHQL
 GRAPHQL
 
 def public_stars(owner, name)
-  env = ENV["PUBLIC_TOKEN"].to_s.empty? ? {} : { "GH_TOKEN" => ENV["PUBLIC_TOKEN"] }
-  out, err, status = Open3.capture3(env, "gh", "api", "--paginate", "-H", "Accept: application/vnd.github.star+json",
-                                    "repos/#{owner}/#{name}/stargazers", "--jq", ".[].starred_at")
-  return out.split.map { _1[0, 10] } if status.success?
-
-  warn "skipped the stars of one public repository: #{err.strip}"
-  nil
+  require "net/http"
+  dates = []
+  (1..20).each do |page|
+    uri = URI("https://api.github.com/repos/#{owner}/#{name}/stargazers?per_page=100&page=#{page}")
+    request = Net::HTTP::Get.new(uri, "Accept" => "application/vnd.github.star+json", "User-Agent" => "profile-redraw")
+    response = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { |http| http.request(request) }
+    unless response.is_a?(Net::HTTPSuccess)
+      warn "skipped the stars of one public repository: HTTP #{response.code}"
+      return nil
+    end
+    list = JSON.parse(response.body)
+    dates.concat(list.map { _1["starred_at"][0, 10] })
+    break if list.size < 100
+  end
+  dates
 end
 
 require "digest"
