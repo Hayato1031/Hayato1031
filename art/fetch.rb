@@ -108,53 +108,30 @@ repos.each do |repo|
   end
 end
 
-# Every star my repositories have received, with its date. A public
-# repository's stars are public, so they are read without any token. A private one is named only by a short
-# key, never its name; if its stars cannot be read, its star count is used
-# and new stars are dated today.
+# Every star my repositories have received, with its date. Where the token
+# cannot read who starred and when, the star count is used instead: earlier
+# stars keep their dates and new ones are dated today (the workflow runs
+# every hour, so that is the day they came). A private repository is named
+# only by a short key, never its name.
 STARS = <<~GRAPHQL
   query($name: String!) { viewer { repository(name: $name) {
     stargazers(first: 100, orderBy: {field: STARRED_AT, direction: ASC}) { edges { starredAt } }
   } } }
 GRAPHQL
 
-def public_stars(owner, name)
-  require "net/http"
-  dates = []
-  (1..20).each do |page|
-    uri = URI("https://api.github.com/repos/#{owner}/#{name}/stargazers?per_page=100&page=#{page}")
-    request = Net::HTTP::Get.new(uri, "Accept" => "application/vnd.github.star+json", "User-Agent" => "profile-redraw")
-    response = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { |http| http.request(request) }
-    unless response.is_a?(Net::HTTPSuccess)
-      warn "skipped the stars of one public repository: HTTP #{response.code}"
-      return nil
-    end
-    list = JSON.parse(response.body)
-    dates.concat(list.map { _1["starred_at"][0, 10] })
-    break if list.size < 100
-  end
-  dates
-end
-
 require "digest"
-owner = graphql("query { viewer { login } }").dig("viewer", "login")
 old_stars = before&.fetch("stars", nil) || []
 starred = []
 repos.select { |repo| repo["stargazerCount"].positive? }.each do |repo|
-  if repo["isPrivate"]
-    key = Digest::SHA256.hexdigest(repo["name"])[0, 8]
-    edges = graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges")
-    dates = edges&.map { _1["starredAt"][0, 10] }
-    unless dates
-      dates = old_stars.select { _1["key"] == key }.map { _1["at"] }.sort.first(repo["stargazerCount"])
-      dates += [Date.today.iso8601] * (repo["stargazerCount"] - dates.size)
-    end
-    dates.each { |at| starred << { "at" => at, "repo" => nil, "key" => key } }
-  else
-    dates = public_stars(owner, repo["name"]) ||
-            old_stars.select { _1["repo"] == repo["name"] }.map { _1["at"] }
-    dates.each { |at| starred << { "at" => at, "repo" => repo["name"] } }
+  count = repo["stargazerCount"]
+  mark = repo["isPrivate"] ? { "repo" => nil, "key" => Digest::SHA256.hexdigest(repo["name"])[0, 8] } : { "repo" => repo["name"] }
+  edges = graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges")
+  dates = edges&.map { _1["starredAt"][0, 10] }
+  unless dates
+    known = old_stars.select { |star| mark.all? { |k, v| star[k] == v } }.map { _1["at"] }.sort
+    dates = known.first(count) + [Date.today.iso8601] * [count - known.size, 0].max
   end
+  dates.each { |at| starred << { "at" => at }.merge(mark) }
 end
 starred = starred.sort_by { [_1["at"], _1["repo"].to_s] }
 
