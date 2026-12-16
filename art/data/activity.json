@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1397,
+  "commits": 1409,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 338
+    "2026-12": 350
   },
   "days": {
     "2025-12-11": 2,
@@ -143,7 +143,8 @@
     "2026-12-12": 23,
     "2026-12-13": 20,
     "2026-12-14": 58,
-    "2026-12-15": 96
+    "2026-12-15": 97,
+    "2026-12-16": 11
   },
   "hours": [
     103,
@@ -155,12 +156,12 @@
     0,
     0,
     9,
-    17,
-    13,
+    18,
+    20,
     43,
-    32,
+    34,
     46,
-    117,
+    118,
     91,
     98,
     80,
@@ -168,14 +169,14 @@
     60,
     88,
     105,
-    98,
+    99,
     115
   ],
   "weekdays": [
     187,
     290,
-    234,
-    116,
+    235,
+    127,
     167,
     208,
     195
@@ -256,7 +257,7 @@
       13,
       6,
       6,
-      14,
+      15,
       9
     ],
     [
@@ -269,12 +270,12 @@
       0,
       0,
       0,
+      3,
+      7,
+      3,
       2,
       0,
-      3,
-      0,
-      0,
-      6,
+      7,
       3,
       4,
       6,
@@ -1237,19 +1238,19 @@
     },
     {
       "at": "2026-01-05",
-      "state": "closed"
-    },
-    {
-      "at": "2026-01-05",
-      "state": "closed"
-    },
-    {
-      "at": "2026-01-05",
       "state": "merged"
     },
     {
       "at": "2026-01-05",
       "state": "merged"
+    },
+    {
+      "at": "2026-01-05",
+      "state": "closed"
+    },
+    {
+      "at": "2026-01-05",
+      "state": "closed"
     },
     {
       "at": "2026-01-06",
@@ -1840,6 +1841,18 @@
       "state": "merged"
     },
     {
+      "at": "2026-09-09",
+      "state": "merged"
+    },
+    {
+      "at": "2026-09-09",
+      "state": "merged"
+    },
+    {
+      "at": "2026-09-16",
+      "state": "merged"
+    },
+    {
       "at": "2026-09-19",
       "state": "merged"
     },
@@ -1849,6 +1862,10 @@
     },
     {
       "at": "2026-09-23",
+      "state": "merged"
+    },
+    {
+      "at": "2026-09-25",
       "state": "merged"
     },
     {
@@ -2058,14 +2075,50 @@
     {
       "at": "2026-11-27",
       "state": "merged"
+    },
+    {
+      "at": "2026-11-30",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-08",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-09",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-15",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-15",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-15",
+      "state": "open"
+    },
+    {
+      "at": "2026-12-15",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-16",
+      "state": "merged"
+    },
+    {
+      "at": "2026-12-16",
+      "state": "open"
     }
   ],
   "languages": {
     "TypeScript": 13206274,
-    "JavaScript": 4844203,
-    "Ruby": 3152014,
-    "HTML": 1772283,
-    "CSS": 1133858,
+    "JavaScript": 4853504,
+    "Ruby": 3190880,
+    "HTML": 1773647,
+    "CSS": 1135673,
     "Python": 241788,
     "Kotlin": 230472,
     "SCSS": 114341,
@@ -2090,19 +2143,21 @@
     },
     {
       "at": "2024-09-20",
-      "repo": "markdown-demo"
+      "repo": null,
+      "key": "ec1fb9ad"
     },
     {
       "at": "2024-09-20",
-      "repo": null
-    },
-    {
-      "at": "2024-09-20",
-      "repo": null
+      "repo": null,
+      "key": "7752f7d6"
     },
     {
       "at": "2024-09-20",
       "repo": "TaskManager"
+    },
+    {
+      "at": "2024-09-20",
+      "repo": "markdown-demo"
     },
     {
       "at": "2025-03-03",
@@ -2110,19 +2165,23 @@
     },
     {
       "at": "2025-07-10",
-      "repo": null
+      "repo": null,
+      "key": "bf5c2694"
     },
     {
       "at": "2026-01-06",
-      "repo": null
+      "repo": null,
+      "key": "ec710bcd"
     },
     {
       "at": "2026-06-04",
-      "repo": null
+      "repo": null,
+      "key": "bcf12961"
     },
     {
       "at": "2026-09-16",
-      "repo": null
+      "repo": null,
+      "key": "bde6ab8b"
     },
     {
       "at": "2026-11-12",
@@ -2154,6 +2213,110 @@
     },
     {
       "at": "2026-11-28",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-10",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-10",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-10",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-10",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-10",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-13",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-15",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-16",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-16",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-16",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-16",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-16",
       "repo": "asobi"
     }
   ],
@@ -2539,13 +2702,13 @@
       3649
     ],
     "2026-12-13": [
-      14155,
-      1476
+      15299,
+      1563
     ]
   },
   "last_commit": {
-    "at": "2026-12-15T21:25:13+09:00",
+    "at": "2026-12-16T14:25:35+09:00",
     "repo": null
   },
-  "asobi_downloads": 1731
+  "asobi_downloads": 1780
 }

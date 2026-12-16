@@ -108,21 +108,49 @@ repos.each do |repo|
   end
 end
 
+# Every star my repositories have received, with its date. A public
+# repository's stars are public, so any token can read them (the workflow
+# uses its own, in PUBLIC_TOKEN). A private one is named only by a short
+# key, never its name; if its stars cannot be read, its star count is used
+# and new stars are dated today.
 STARS = <<~GRAPHQL
   query($name: String!) { viewer { repository(name: $name) {
     stargazers(first: 100, orderBy: {field: STARRED_AT, direction: ASC}) { edges { starredAt } }
   } } }
 GRAPHQL
+
+def public_stars(owner, name)
+  env = ENV["PUBLIC_TOKEN"].to_s.empty? ? {} : { "GH_TOKEN" => ENV["PUBLIC_TOKEN"] }
+  out, err, status = Open3.capture3(env, "gh", "api", "--paginate", "-H", "Accept: application/vnd.github.star+json",
+                                    "repos/#{owner}/#{name}/stargazers", "--jq", ".[].starred_at")
+  return out.split.map { _1[0, 10] } if status.success?
+
+  warn "skipped the stars of one public repository: #{err.strip}"
+  nil
+end
+
+require "digest"
+owner = graphql("query { viewer { login } }").dig("viewer", "login")
+old_stars = before&.fetch("stars", nil) || []
 starred = []
 repos.select { |repo| repo["stargazerCount"].positive? }.each do |repo|
-  edges = graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges")
-  unless edges
-    starred = nil # one repository could not be read: keep the old stars
-    break
+  if repo["isPrivate"]
+    key = Digest::SHA256.hexdigest(repo["name"])[0, 8]
+    edges = graphql(STARS, soft: true, name: repo["name"])&.dig("viewer", "repository", "stargazers", "edges")
+    dates = edges&.map { _1["starredAt"][0, 10] }
+    unless dates
+      dates = old_stars.select { _1["key"] == key }.map { _1["at"] }.sort.first(repo["stargazerCount"])
+      dates += [Date.today.iso8601] * (repo["stargazerCount"] - dates.size)
+    end
+    dates.each { |at| starred << { "at" => at, "repo" => nil, "key" => key } }
+  else
+    dates = public_stars(owner, repo["name"]) ||
+            old_stars.select { _1["repo"] == repo["name"] }.map { _1["at"] }
+    dates.each { |at| starred << { "at" => at, "repo" => repo["name"] } }
   end
-  edges.each { |edge| starred << { "at" => edge["starredAt"][0, 10], "repo" => repo["isPrivate"] ? nil : repo["name"] } }
 end
-starred = starred ? starred.sort_by { _1["at"] } : (before&.fetch("stars", nil) || [])
+starred = starred.sort_by { [_1["at"], _1["repo"].to_s] }
+
 # Lines I added and deleted each week, from GitHub's own statistics. GitHub
 # works them out only when asked (it answers 202 until they are ready), so
 # every repository is asked once to start the work, then again in rounds.
