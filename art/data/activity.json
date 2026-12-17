@@ -2117,8 +2117,8 @@
   "languages": {
     "TypeScript": 13206274,
     "JavaScript": 4853504,
-    "Ruby": 3191501,
-    "HTML": 1773647,
+    "Ruby": 3192662,
+    "HTML": 1773801,
     "CSS": 1136129,
     "Python": 241788,
     "Kotlin": 230472,
@@ -2330,6 +2330,10 @@
     },
     {
       "at": "2026-12-16",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-17",
       "repo": "asobi"
     },
     {
@@ -2727,5 +2731,5 @@
     "at": "2026-12-17T23:51:40+09:00",
     "repo": "asobi"
   },
-  "asobi_downloads": 1822
+  "asobi_downloads": 1833
 }
