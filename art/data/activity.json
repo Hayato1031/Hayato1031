@@ -2355,6 +2355,10 @@
     {
       "at": "2026-12-18",
       "repo": "asobi"
+    },
+    {
+      "at": "2026-12-18",
+      "repo": "asobi"
     }
   ],
   "tide": {
@@ -2747,5 +2751,5 @@
     "at": "2026-12-18T20:58:26+09:00",
     "repo": null
   },
-  "asobi_downloads": 1867
+  "asobi_downloads": 1872
 }
