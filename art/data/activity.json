@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1463,
+  "commits": 1473,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 404
+    "2026-12": 414
   },
   "days": {
     "2026-01-02": 1,
@@ -149,7 +149,7 @@
     "2026-12-19": 23,
     "2026-12-20": 8,
     "2026-12-21": 2,
-    "2026-12-22": 2
+    "2026-12-22": 12
   },
   "hours": [
     105,
@@ -165,11 +165,11 @@
     20,
     43,
     34,
-    46,
+    47,
     120,
-    96,
-    108,
-    88,
+    100,
+    112,
+    89,
     73,
     60,
     91,
@@ -180,7 +180,7 @@
   "weekdays": [
     195,
     292,
-    237,
+    247,
     136,
     174,
     211,
@@ -253,11 +253,11 @@
       4,
       7,
       8,
-      10,
-      36,
-      12,
-      16,
       11,
+      36,
+      16,
+      20,
+      12,
       11,
       13,
       6,
@@ -2121,9 +2121,9 @@
   "languages": {
     "TypeScript": 13206274,
     "JavaScript": 4882608,
-    "Ruby": 3384544,
-    "HTML": 1773944,
-    "CSS": 1136129,
+    "Ruby": 3387891,
+    "HTML": 1774086,
+    "CSS": 1136219,
     "Python": 241788,
     "Kotlin": 230472,
     "SCSS": 114341,
@@ -2362,6 +2362,10 @@
     },
     {
       "at": "2026-12-18",
+      "repo": "asobi"
+    },
+    {
+      "at": "2026-12-22",
       "repo": "asobi"
     }
   ],
@@ -2751,13 +2755,13 @@
       2016
     ],
     "2026-12-20": [
-      33,
-      4
+      648,
+      70
     ]
   },
   "last_commit": {
-    "at": "2026-12-22T09:59:43+09:00",
-    "repo": null
+    "at": "2026-12-22T17:25:05+09:00",
+    "repo": "asobi"
   },
-  "asobi_downloads": 2092
+  "asobi_downloads": 2132
 }
