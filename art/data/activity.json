@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1511,
+  "commits": 1522,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 452
+    "2026-12": 463
   },
   "days": {
     "2026-01-02": 1,
@@ -150,7 +150,7 @@
     "2026-12-20": 8,
     "2026-12-21": 2,
     "2026-12-22": 35,
-    "2026-12-23": 15
+    "2026-12-23": 26
   },
   "hours": [
     113,
@@ -163,14 +163,14 @@
     1,
     9,
     24,
-    23,
-    44,
+    24,
+    46,
     34,
     47,
-    121,
-    100,
-    113,
-    91,
+    123,
+    104,
+    114,
+    92,
     75,
     62,
     95,
@@ -182,7 +182,7 @@
     195,
     292,
     270,
-    151,
+    162,
     174,
     211,
     218
@@ -277,14 +277,14 @@
       0,
       0,
       4,
-      10,
-      4,
+      11,
+      6,
       2,
       0,
-      7,
-      7,
-      4,
-      7,
+      9,
+      11,
+      5,
+      8,
       12,
       6,
       4,
@@ -2121,11 +2121,11 @@
   ],
   "languages": {
     "TypeScript": 13206274,
-    "JavaScript": 5032628,
-    "Ruby": 3440280,
-    "HTML": 1868809,
-    "CSS": 1142926,
-    "Python": 244426,
+    "JavaScript": 5125078,
+    "Ruby": 3463296,
+    "HTML": 1898246,
+    "CSS": 1146541,
+    "Python": 247871,
     "Kotlin": 230472,
     "SCSS": 114341,
     "Shell": 47333,
@@ -2764,13 +2764,13 @@
       2016
     ],
     "2026-12-20": [
-      8700,
-      1977
+      10342,
+      2428
     ]
   },
   "last_commit": {
-    "at": "2026-12-23T11:00:09+09:00",
+    "at": "2026-12-23T17:00:22+09:00",
     "repo": null
   },
-  "asobi_downloads": 2142
+  "asobi_downloads": 2148
 }
