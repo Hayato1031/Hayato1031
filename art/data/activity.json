@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1564,
+  "commits": 1586,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 505
+    "2026-12": 527
   },
   "days": {
     "2026-01-02": 1,
@@ -151,7 +151,7 @@
     "2026-12-21": 2,
     "2026-12-22": 35,
     "2026-12-23": 45,
-    "2026-12-24": 23
+    "2026-12-24": 45
   },
   "hours": [
     120,
@@ -166,15 +166,15 @@
     25,
     25,
     47,
-    35,
-    47,
-    126,
-    105,
-    117,
-    93,
-    76,
-    63,
-    96,
+    36,
+    50,
+    131,
+    109,
+    120,
+    95,
+    77,
+    65,
+    97,
     109,
     103,
     135
@@ -184,7 +184,7 @@
     292,
     270,
     181,
-    197,
+    219,
     211,
     218
   ],
@@ -306,15 +306,15 @@
       3,
       1,
       4,
-      8,
-      5,
-      11,
-      19,
-      25,
-      20,
       9,
-      3,
-      11,
+      8,
+      16,
+      23,
+      28,
+      22,
+      10,
+      5,
+      12,
       5,
       6,
       9
@@ -2122,10 +2122,10 @@
   ],
   "languages": {
     "TypeScript": 13206274,
-    "JavaScript": 5283822,
-    "Ruby": 3543041,
-    "HTML": 2010571,
-    "CSS": 1159948,
+    "JavaScript": 5356222,
+    "Ruby": 3586405,
+    "HTML": 2013712,
+    "CSS": 1162871,
     "Python": 247867,
     "Kotlin": 230472,
     "SCSS": 114341,
@@ -2765,13 +2765,13 @@
       2016
     ],
     "2026-12-20": [
-      20495,
-      4047
+      23537,
+      4197
     ]
   },
   "last_commit": {
-    "at": "2026-12-24T12:01:06+09:00",
+    "at": "2026-12-24T20:01:31+09:00",
     "repo": null
   },
-  "asobi_downloads": 2172
+  "asobi_downloads": 2173
 }
