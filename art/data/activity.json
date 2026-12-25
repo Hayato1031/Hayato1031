@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1632,
+  "commits": 1814,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 573
+    "2026-12": 755
   },
   "days": {
     "2026-01-02": 1,
@@ -152,29 +152,30 @@
     "2026-12-22": 35,
     "2026-12-23": 45,
     "2026-12-24": 53,
-    "2026-12-25": 38
+    "2026-12-25": 209,
+    "2026-12-26": 11
   },
   "hours": [
-    128,
-    104,
-    68,
-    49,
-    12,
+    133,
+    120,
+    94,
+    57,
+    13,
     7,
     2,
     1,
     11,
-    26,
-    26,
-    48,
+    38,
     37,
-    51,
-    132,
-    111,
-    123,
-    97,
-    78,
-    66,
+    69,
+    49,
+    53,
+    152,
+    125,
+    147,
+    100,
+    81,
+    70,
     99,
     113,
     105,
@@ -186,8 +187,8 @@
     270,
     181,
     227,
-    249,
-    218
+    420,
+    229
   ],
   "punch": [
     [
@@ -322,36 +323,36 @@
     ],
     [
       19,
-      10,
-      8,
-      14,
+      23,
+      33,
+      21,
       1,
       1,
       1,
       0,
       4,
-      3,
-      2,
-      10,
-      8,
-      5,
-      14,
-      14,
-      13,
-      3,
-      4,
       15,
+      13,
+      31,
+      20,
+      7,
+      34,
+      28,
+      37,
+      6,
+      7,
+      19,
       21,
       28,
       32,
       19
     ],
     [
-      10,
-      9,
+      15,
       12,
-      5,
-      0,
+      13,
+      6,
+      1,
       0,
       0,
       0,
@@ -2123,10 +2124,10 @@
   ],
   "languages": {
     "TypeScript": 13206274,
-    "JavaScript": 5717558,
-    "Ruby": 4201966,
-    "HTML": 2100563,
-    "CSS": 1170439,
+    "JavaScript": 5951555,
+    "Ruby": 5160705,
+    "HTML": 2101448,
+    "CSS": 1170829,
     "Python": 306463,
     "Kotlin": 230472,
     "SCSS": 114341,
@@ -2766,13 +2767,13 @@
       2016
     ],
     "2026-12-20": [
-      49595,
-      7447
+      77832,
+      11376
     ]
   },
   "last_commit": {
-    "at": "2026-12-25T22:32:26+09:00",
+    "at": "2026-12-26T04:32:41+09:00",
     "repo": null
   },
-  "asobi_downloads": 2391
+  "asobi_downloads": 2543
 }
