@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1837,
+  "commits": 1840,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 778
+    "2026-12": 781
   },
   "days": {
     "2026-01-02": 1,
@@ -154,7 +154,7 @@
     "2026-12-24": 53,
     "2026-12-25": 209,
     "2026-12-26": 28,
-    "2026-12-27": 6
+    "2026-12-27": 9
   },
   "hours": [
     134,
@@ -164,10 +164,10 @@
     14,
     9,
     4,
-    2,
+    3,
     12,
-    38,
-    38,
+    39,
+    39,
     70,
     50,
     54,
@@ -183,7 +183,7 @@
     139
   ],
   "weekdays": [
-    201,
+    204,
     292,
     270,
     181,
@@ -200,10 +200,10 @@
       1,
       1,
       1,
-      0,
       1,
+      1,
+      3,
       2,
-      1,
       5,
       0,
       10,
@@ -2384,6 +2384,10 @@
     {
       "at": "2026-12-26",
       "repo": "asobi"
+    },
+    {
+      "at": "2026-12-27",
+      "repo": "asobi"
     }
   ],
   "tide": {
@@ -2774,11 +2778,15 @@
     "2026-12-20": [
       77862,
       11376
+    ],
+    "2026-12-27": [
+      20,
+      0
     ]
   },
   "last_commit": {
-    "at": "2026-12-27T06:33:52+09:00",
+    "at": "2026-12-27T10:34:01+09:00",
     "repo": null
   },
-  "asobi_downloads": 2640
+  "asobi_downloads": 2642
 }
