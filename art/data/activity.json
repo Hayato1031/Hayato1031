@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1944,
+  "commits": 1966,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 885
+    "2026-12": 907
   },
   "days": {
     "2026-01-02": 1,
@@ -156,12 +156,12 @@
     "2026-12-26": 28,
     "2026-12-27": 34,
     "2026-12-28": 44,
-    "2026-12-29": 35
+    "2026-12-29": 57
   },
   "hours": [
     144,
     136,
-    105,
+    113,
     61,
     16,
     11,
@@ -170,15 +170,15 @@
     14,
     41,
     41,
-    72,
-    52,
-    57,
-    161,
-    127,
-    150,
-    109,
-    88,
-    73,
+    74,
+    54,
+    58,
+    162,
+    128,
+    154,
+    110,
+    89,
+    74,
     107,
     117,
     109,
@@ -187,7 +187,7 @@
   "weekdays": [
     229,
     336,
-    305,
+    327,
     181,
     227,
     420,
@@ -249,7 +249,7 @@
     [
       24,
       27,
-      11,
+      19,
       19,
       11,
       5,
@@ -258,15 +258,15 @@
       1,
       7,
       5,
-      7,
-      8,
-      11,
-      37,
-      16,
-      21,
-      14,
-      13,
+      9,
+      10,
+      12,
+      38,
+      17,
+      25,
       15,
+      14,
+      16,
       10,
       7,
       15,
@@ -2127,8 +2127,8 @@
   ],
   "languages": {
     "TypeScript": 13206274,
-    "JavaScript": 6241623,
-    "Ruby": 5245426,
+    "JavaScript": 6244711,
+    "Ruby": 5280280,
     "HTML": 2177361,
     "CSS": 1170829,
     "Python": 362317,
@@ -2795,13 +2795,13 @@
       11376
     ],
     "2026-12-27": [
-      9924,
-      884
+      11706,
+      2375
     ]
   },
   "last_commit": {
-    "at": "2026-12-29T10:38:37+09:00",
+    "at": "2026-12-29T19:42:19+09:00",
     "repo": null
   },
-  "asobi_downloads": 3897
+  "asobi_downloads": 4094
 }
