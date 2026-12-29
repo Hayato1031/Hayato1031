@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 1966,
+  "commits": 1978,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 907
+    "2026-12": 919
   },
   "days": {
     "2026-01-02": 1,
@@ -156,13 +156,14 @@
     "2026-12-26": 28,
     "2026-12-27": 34,
     "2026-12-28": 44,
-    "2026-12-29": 57
+    "2026-12-29": 65,
+    "2026-12-30": 4
   },
   "hours": [
-    144,
-    136,
-    113,
-    61,
+    145,
+    137,
+    114,
+    62,
     16,
     11,
     4,
@@ -178,17 +179,17 @@
     154,
     110,
     89,
-    74,
-    107,
-    117,
+    75,
     109,
-    144
+    118,
+    112,
+    145
   ],
   "weekdays": [
     229,
     336,
-    327,
-    181,
+    335,
+    185,
     227,
     420,
     246
@@ -266,17 +267,17 @@
       25,
       15,
       14,
-      16,
-      10,
-      7,
-      15,
-      19
+      17,
+      12,
+      8,
+      18,
+      20
     ],
     [
-      19,
-      10,
-      4,
-      1,
+      20,
+      11,
+      5,
+      2,
       0,
       1,
       0,
@@ -2127,9 +2128,9 @@
   ],
   "languages": {
     "TypeScript": 13206274,
-    "JavaScript": 6244711,
+    "JavaScript": 6225042,
     "Ruby": 5280280,
-    "HTML": 2177361,
+    "HTML": 2177857,
     "CSS": 1170829,
     "Python": 362317,
     "Kotlin": 230472,
@@ -2795,13 +2796,13 @@
       11376
     ],
     "2026-12-27": [
-      11706,
-      2375
+      11930,
+      2540
     ]
   },
   "last_commit": {
-    "at": "2026-12-29T19:42:19+09:00",
+    "at": "2026-12-30T03:42:44+09:00",
     "repo": null
   },
-  "asobi_downloads": 4094
+  "asobi_downloads": 4140
 }
