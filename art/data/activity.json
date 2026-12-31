@@ -3,7 +3,7 @@
   "note": "Totals over every repository I started (forks left out): my commits on default branches by month, by day for the last year, by hour and weekday in Japan time, bytes of each language, every star my repositories have received (repository named only when public), my latest commit, lines I added and deleted each week, and asobi's downloads. No names.",
   "repositories": 109,
   "private": 72,
-  "commits": 2010,
+  "commits": 2018,
   "months": {
     "2022-06": 8,
     "2022-11": 1,
@@ -40,7 +40,7 @@
     "2026-08": 72,
     "2026-09": 34,
     "2026-11": 116,
-    "2026-12": 951
+    "2026-12": 959
   },
   "days": {
     "2026-01-02": 1,
@@ -158,7 +158,7 @@
     "2026-12-28": 44,
     "2026-12-29": 66,
     "2026-12-30": 24,
-    "2026-12-31": 11
+    "2026-12-31": 19
   },
   "hours": [
     146,
@@ -173,14 +173,14 @@
     43,
     43,
     76,
-    55,
-    59,
-    163,
-    129,
-    157,
-    111,
-    89,
-    76,
+    56,
+    60,
+    164,
+    130,
+    158,
+    112,
+    90,
+    77,
     110,
     119,
     113,
@@ -191,7 +191,7 @@
     336,
     336,
     205,
-    238,
+    246,
     420,
     246
   ],
@@ -313,14 +313,14 @@
       4,
       2,
       5,
-      9,
-      8,
-      16,
-      23,
-      28,
-      22,
       10,
-      5,
+      9,
+      17,
+      24,
+      29,
+      23,
+      11,
+      6,
       13,
       8,
       7,
@@ -2797,13 +2797,13 @@
       11376
     ],
     "2026-12-27": [
-      12097,
+      12127,
       2578
     ]
   },
   "last_commit": {
-    "at": "2026-12-31T11:44:13+09:00",
+    "at": "2026-12-31T19:44:37+09:00",
     "repo": null
   },
-  "asobi_downloads": 4255
+  "asobi_downloads": 4334
 }
